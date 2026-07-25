@@ -1,0 +1,19 @@
+h1 {
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+h2 {/* color - aplica uma cor no texto do elemento
+    selecionado */
+ color:hsla(220, 84%, 10%, 0.842);
+}
+
+  section { /* background-color - aplica uma cor de fundo no elemento selecionado */
+    background-color: yellowgreen
+  }
+
+    p {
+      font: monospace;
+    }
+
+    li {
+      color: rgb(20, 16, 16);} 
